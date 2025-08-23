@@ -1,11 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Payooo Mobile Bank</title>
-</head>
-<body>
-  
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payooo Mobile Bank</title>
+    <!-- daisyUI cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- tailwind CSS cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="bg-[#F4F5F7] text-[#080808] h-[100vh] flex flex-col justify-center items-center"
+  >
+    <figure
+      class="w-[320px] h-[130px] bg-[url(./assets/bg.png)] bg-no-repeat bg-cover flex justify-center items-center"
+    >
+      <img src="./assets/Group.png" alt="" srcset="" />
+    </figure>
+    <form
+      id="login-form"
+      class="w-[400px] bg-white p-8 flex flex-col gap-4 rounded-3xl"
+    >
+      <p id="error-message"></p>
+      <div>
+        <label class="font-medium" for="">Mobile Number</label>
+        <br />
+        <input
+          type="text"
+          placeholder="Enter your number"
+          id="mobile-number"
+          class="w-full input mt-4 rounded-4xl p-6 bg-[#F4F5F7] font-light text-base"
+        />
+      </div>
+      <div>
+        <label class="font-medium" for="">4 digit Pin</label>
+        <br />
+        <input
+          type="text"
+          placeholder="Enter 4 digit Pin"
+          id="pin-number"
+          class="w-full input mt-4 rounded-4xl p-6 bg-[#F4F5F7] font-light text-base"
+        />
+      </div>
+      <button
+        id="login"
+        class="btn bg-[#082EF2] text-white rounded-4xl font-semibold text-xl p-6"
+      >
+        Login
+      </button>
+    </form>
+    <script src="./index.js"></script>
+  </body>
 </html>
